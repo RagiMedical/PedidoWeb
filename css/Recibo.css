@@ -1,0 +1,92 @@
+    #cabecalho {
+    background-color:#1d5b3c;    /* #A9F5A9; VERDE CLARO */
+    width:85%;
+    height:45px;
+    border-radius:5px;
+	margin-left:10%;
+	text-align:center;
+}	
+.cabe p{
+	margin:0;
+	line-height:1;
+}
+#ragi {
+    background-color:#1d5b3c;  /* VERDE ESCURO - SITE */ 
+    width:85%;
+    height:26px;
+    border-radius:5px;
+	margin-top:3px;
+	margin-left:10%;
+	text-align:center;
+}	
+#dados {
+	border: 2px solid gray;
+    width:85%;
+	height:auto;
+	border-radius:5px;
+	margin-top:3px;
+	margin-left:10%;
+	text-align:justify;
+	
+}	
+#produtos {
+	border: 2px solid gray;
+    width:85%;
+	border-radius:5px;
+	margin-top:4px;
+	margin-left:10%;
+	font: normal 15px calibri;
+}	
+label.cabe {
+	 display:inline-block;
+	 color:white;
+	 font: bold 15px calibri;
+	 text-align:center;
+	 width:80%;
+	 padding-top:2px;
+	 padding-bottom:2px;
+	 margin-left:10%
+}
+label.lb1 {
+     display:inline-block;	
+	 color:black;
+	 text-align:left;
+	 margin-left:10px;
+     font: bold 14px calibri;
+	 
+}
+label.lb2 {
+     display:inline-block;	
+	 color:black;
+	 text-align:left;
+	 margin-left:1px;   
+	 font: normal 14px tahoma;
+	 
+}
+
+form{
+	width:95%;
+	height:100%;
+}
+
+input[type=submit] {
+    width: 15%;
+    background-color: #1d5b3c;
+    color: white;
+	height:50px;   	
+	text-align:center;
+	margin-left:45%;
+	border-radius:5px;
+	letter-spacing: 0.8px;
+	border-radius:10px;
+    font: bold 16px tahoma;	
+}
+input:hover {
+    background-color: #7a938d;	/* CINZA - HOVER PARA VERDE ESCURO */
+}
+
+
+strong{
+	float:left
+	
+}

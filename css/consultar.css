@@ -1,0 +1,110 @@
+.cab{
+    border: 0;
+    width: 95%;
+    text-align: center;
+    display: inline-block;	
+}
+.cab1 {
+    background-color: #1d5b3c;   /* VERDE ESCURO SITE */
+    height: 27px;
+    width: 98%;
+}
+.cab2{
+    color: white;
+    background-color: #04722c; /* VERDE RAGI */
+}
+.img{
+	width:100px;
+	height:100%;
+	float:left;
+}
+.corpo{
+	width: auto;
+    text-align: center;
+}
+.grid_l {
+    font-family:calibri;
+    font-size:14px;
+}
+.button{    
+    width: 15%;
+	background-color: #1d5b3c;
+	color: white;   
+	height: 50px;
+    cursor: pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-radius:10px;
+    border-style: solid;    
+    font: bold 16px tahoma;
+    
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+.button:hover {
+    background-color: #7a938d;	/* CINZA - HOVER PARA VERDE ESCURO */
+}
+
+.anteprox{
+	float:right;	
+	cursor: pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-style: solid;
+    border-radius: 10px;
+    font: bold 16px tahoma;
+    background-color: #1d5b3c;
+    color: white;   
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+	width:10%;
+	height:50px;	
+	margin-right:10px;
+}
+
+.anteprox:hover {
+    background-color: #7a938d;	
+}
+tr:nth-child(even){
+    background-color:#94c1ab;
+}
+table{
+    margin: 0;
+    width:100%;
+    margin-right:2%;
+}
+
+
+strong{
+	color:white;
+}
+
+p{
+	float:left;
+	margin:1.5% 0 0 6%;
+	font-weight:bold;
+	
+}
+#texto_cima{
+	display:inline-block;
+}
+.btnmes{
+	border-style:solid;
+	border-radius:5px;
+	font:bold 15px tahoma; 
+	height:24px;
+	cursor:pointer;
+    width:100%;
+}
+.btnmes:hover {
+    background-color:#7a938d;	
+}
+body{
+    margin: 0 auto;
+    background-color: #e6e6e6;
+}
+.btn_selec_pedido {
+    background-color: #1d5b3c; /*VERDE ESCURO */
+    color: white;   
+}
+.btn_selec_pedido:hover {
+    background-color: #ff0f00;     /*   #7a938d; /*cinza	*/
+}

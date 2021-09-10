@@ -1,0 +1,140 @@
+body{
+    margin: 0 auto; 
+    background-color:#e6e6e6;
+}
+#cabecalho {
+    background-color:#1d5b3c; 
+    width:100%;
+    height:55px;
+    border-radius:5px;
+	text-align:center;
+}	
+.cabe p{
+	margin:0;
+	line-height:1;
+}
+#corpo {
+	border: 2px solid gray;
+    width:50%;
+	border-radius:5px;
+	margin-top:20px;
+	margin-left:25%;
+	font: normal 15px calibri;
+}	
+#bloco1 {
+	border: 2px solid gray;
+    width:50%;
+	border-radius:5px;
+	margin-top:20px;
+	margin-left:25%;
+	font: normal 15px calibri;
+	height:75px;
+}	
+
+#ragi {
+    background-color:#1d5b3c;   /*verde CLARO */
+    width:100%;
+    height:26px;
+    border-radius:5px;
+	margin-top:3px;
+	text-align:center;
+}	
+#dados {
+	border: 2px solid gray;
+    width:85%;
+	height:20%;
+	border-radius:5px;
+	margin-top:3px;
+	margin-left:10%;
+	text-align:justify;
+	
+}	
+#produtos {
+	border: 2px solid gray;
+    width:85%;
+	border-radius:5px;
+	margin-top:4px;
+	margin-left:10%;
+	font: normal 15px calibri;
+}	
+label.cabe {
+	 display:inline-block;
+	 color:white;  /*VERDE ESCURO */
+	 font: bold 15px calibri;
+	 text-align:center;
+	 width:80%;
+	 padding-top:2px;
+	 padding-bottom:2px;
+	 margin-left:10%
+}
+
+label.lb1 {
+     display:inline-block;	
+	 text-align:left;
+	 margin-left:10px;
+     font: bold 14px calibri;
+	 
+}
+label.lb2 {
+     display:inline-block;	
+	 color:black;
+	 text-align:left;
+	 margin-left:1px;   
+	 font: normal 15px calibri;
+	 
+}
+
+form{
+	width:100%;
+	height:100%;
+}
+
+#botoes {
+	border: 2px solid gray;
+    width:50%;
+    height:auto;
+    display:inline-block;
+	border-radius:5px;
+	margin-top:20px;
+	margin-left:25%;
+	font: normal 15px calibri;
+	   
+}	
+.button {
+    
+	float:right;
+    width: 50%;
+    height:40px;
+    cursor: pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-style: solid;    
+    font: bold 18px tahoma;
+    background-color: #1d5b3c;
+    color: white;   
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+.button:hover {
+    background-color: #7a938d;	
+}
+	
+.voltar {
+	float:left;
+    width: 50%;
+    height:40px;
+    cursor: pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-style: solid;    
+    font: bold 18px tahoma;
+    background-color: #1d5b3c;
+    color: white;   
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+.voltar:hover {
+    background-color: #7a938d;	
+}
+	
+strong{
+	float:left
+}

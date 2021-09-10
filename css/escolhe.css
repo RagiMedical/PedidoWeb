@@ -1,0 +1,45 @@
+.img{
+	width:100;
+	text-align:center;
+}
+.corpo{
+	width:100;
+	text-align:center;
+}
+.button{
+	font:bold 18px tahoma;
+	width:20%;
+	height:50px;
+	cursor:pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-radius: 10px;
+    border-style: solid;    
+    font: bold 18px tahoma;
+    background-color: #1d5b3c;
+    color: white;   
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+.button:hover {
+    background-color: #7a938d;	
+}
+body{
+    margin: 0 auto;
+    background-color: #e6e6e6;
+}
+.AlertaDiu{
+	font:bold 18px tahoma;
+	width:90%;
+	height:70px;
+    font-family: "Source Sans Pro", sans-serif;
+    border-radius: 10px;
+    border-style: solid;    
+    font: bold 20px tahoma;
+    background-color: #1d5b3c;
+    color: white;   
+    letter-spacing: 0.8px;
+    margin-left:5%;
+    padding-left:5px;
+    padding-right:5px;
+    text-align:center;
+}

@@ -1,0 +1,119 @@
+body{
+    margin: 0 auto;
+    background-color: #e6e6e6;
+}
+#login-box{
+   width: 420px;
+    height: 260px;
+    margin: 140px auto 0px;
+}
+#login-box-alterar{
+    background-color: #1992b7;
+    width:380px;
+    height:290px;
+    margin:140px auto 0px;
+    border-radius:5px;
+}
+#login-box-interno{
+    width: 400px;
+    height: 240px;
+    background-color: #1d5b3c;
+    position: absolute;
+    margin: 10px;
+    box-shadow: 0px 0px 5px black;
+    overflow: hidden;
+}
+
+#login-box-label{
+    background-color: #1d5b3c;
+    height: 40px;
+    text-align: center;
+    font: bold 20px roboto;
+    color: white;
+    margin-top:10px;
+}
+.input-div{
+    margin:10px;
+	margin-left:35px;
+	padding:5px;
+}
+.input-div input{
+	width:310px;
+	height:35px;
+	padding-left:5px;
+	font: normal 13px sans-serif;
+	color:#aeaeae;
+	outline:none;
+}
+.input-div input:hover{
+    border: 2px solid gray;   
+}
+#Title-a{
+  margin-top: 10px;  
+}
+#div-top{
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    text-align: center;
+    font: bold 20px roboto;    
+}
+#div-top a{
+    color:#1d5b3c;/*verde escuro*/
+}
+
+#botoes{             
+    width:320px;
+	margin-left:35px;
+}
+
+#botao{
+	float:right;
+    background-color:red;
+	padding:5px 15px;
+	font:bold 12px sans-serif;
+	border-radius: 20px;
+	text-shadow:0px 1px 0px white;
+	border:1px solid #9eb9c3;
+	background:#edf6f9;
+	color:#527988;
+	box-shadow:0px 0px 10px #c9c9c9;
+	cursor:pointer;
+}
+#botao-left{
+    width:30%;
+	height:35px;
+	float:left;
+	margin-left:1%;
+    cursor: pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-style: solid;    
+    font: bold 14px roboto;
+    background-color: white;
+    color: #1d5b3c;   /*verde escuro*/
+    letter-spacing: 0.8px;
+	border-radius:10px;
+}
+#botao-right{
+    width:30%;
+	height:35px;
+	float:right;
+    cursor: pointer;
+    font-family: "Source Sans Pro", sans-serif;
+    border-style: solid;    
+    font: bold 14px roboto;
+    background-color: white;
+    color: #1d5b3c;   
+    letter-spacing: 0.8px;
+	border-radius:10px;
+}
+
+#botao-right:hover{
+	background-color:#1d5b3c;/*verde escuro*/
+    color:white;
+}
+
+#botao-left:hover{
+	background-color:#1d5b3c;/*verde escuro*/   
+    color:white;
+}
