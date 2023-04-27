@@ -20,6 +20,9 @@ if(!isset($_SESSION)){session_start();}
 	} else if ($_SESSION['tipo']=='2' or $_SESSION['tipo']=='3') {  //diu 
 		$query = "SELECT codigo,descri,unid,pr_unit,unimed FROM produto WHERE diu='S' order by ordem";
 		$Qaux2=@mysqli_query($con,$query);
+	}else if ($_SESSION['tipo']=='6') {  //diu 
+		$query = "SELECT codigo,descri,unid,pr_unit,unimed FROM produto WHERE PedUnico='S' order by ordem";
+		$Qaux2=@mysqli_query($con,$query);
 	}
 	
 	$query="SELECT * FROM venda WHERE cliente=".$_SESSION["cliente"]." and fechado='N' and usuario=".$_SESSION['usuario'];

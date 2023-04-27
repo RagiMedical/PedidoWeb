@@ -1,5 +1,8 @@
 <html>
 	<head>
+		
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<script type="text/javascript">
 		var Contador = -1;
 function atualizaContador(segundos) 
@@ -28,6 +31,8 @@ function atualizaContador(segundos)
 		$mensagem="A senha atual está incorreta";
 	}elseif($_SESSION['tipoerro']==7){
 		$mensagem="usuario ou senha incorretos";
+	}elseif($_SESSION['tipoerro']==8){
+		$mensagem="Guia inválida ou já está em uso";
 	}
 	
 	

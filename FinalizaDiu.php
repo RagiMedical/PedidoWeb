@@ -75,7 +75,7 @@ if(!isset($_SESSION)){session_start();}
 	$l='<label class="lblnum_ped">Hora:&nbsp;'.$vHora.'</label><br></div>';
 	echo $l;
 
-	$l='<div class="inf_num_ped"> <label class="lblnum_ped">Cliente Solicitante:&nbsp;'.$_SESSION['nomecliente'].'</label><br>';
+	$l='<div class="inf_num_ped"> <label class="lblnum_ped">Hospital/Clinica:&nbsp;'.$_SESSION['nomecliente'].'</label><br>';
 	echo $l;
 	
 	$l='<label class="lblnum_ped">Endereço:&nbsp;'.$_SESSION['endereco'].'</label><br>';

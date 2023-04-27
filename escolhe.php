@@ -145,6 +145,31 @@ if (isset($_SESSION['cliente'])){
 			$l='</fieldset></form>';
 			echo $l;
 		}
+		else if ($_SESSION['tipo']=='6') { //menu para clientes IMUNO unimed
+            
+			if ($_SESSION['digitar']=='S') {
+				$l1='formaction="ChamaPedidoUnico.php"';
+				$l='<input type="submit" class="button" value="Digitar Pedidos"'.$l1.'/><br><br>';
+				echo $l;
+			}
+		
+			if ($_SESSION['consultar']=='S') {
+				$l1='formaction="chamaconsultarPedUnico.php"';
+				$l='<input type="submit" class="button" value="Consultar Pedidos"'.$l1.'/><br><br>';
+				echo $l;
+			}
+		
+			$l='<input type="submit" class="button" value="Alterar Senha" formaction="Alterar_Senha.php"/><br><br>';
+			echo $l;
+
+			$l='<input type="submit" class="button" value="Sair" formaction="encerrar.php"/><br><br>';
+			echo $l;
+
+			$l='</fieldset>';
+			echo $l; 
+			$l='</form>';
+			echo $l;
+		}
 	$l='</fieldset></form>';
 	echo $l;
 } else {include('erro.php');}        

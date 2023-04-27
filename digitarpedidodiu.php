@@ -106,13 +106,13 @@
                     </div>
                     <div class="corpobuttons">
                         <?php
-						for ($i=1;$i<=6;$i++) {
-							if ($vPro=@mysqli_fetch_array($Qaux2)) {	  
-								$l=number_format($vPro[3],2,',','.');
-                                $nome=$vPro[1].' ('.$vPro[4].')';
-								echo "<input type='submit' class='buttonProduto' onclick='return OnClickProduto($vPro[0])' value='$nome'>";
-							}
+					for ($i=1;$i<=7;$i++) {
+						if ($vPro=@mysqli_fetch_array($Qaux2)) {	  
+							$l=number_format($vPro[3],2,',','.');
+                                			$nome=$vPro[1].' ('.$vPro[4].')';
+							echo "<input type='submit' class='buttonProduto' onclick='return OnClickProduto($vPro[0])' value='$nome'>";
 						}
+					}
                     ?>
                     </div>
                 </nav>
