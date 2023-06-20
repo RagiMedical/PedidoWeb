@@ -29,6 +29,7 @@ if (isset($_SESSION['pedido'])) {
     $vEntrega=$vCampos["entrega"];
     $vPedidoHora=$vCampos["pedidohora"];
     $vObserv1=$vCampos["observ1"];
+    $vObserv2=$vCampos["observ2"];
     $vObserv3=$vCampos["observ3"];
     $vCP=$vCampos["condpag"];
          
@@ -76,7 +77,12 @@ if (isset($_SESSION['pedido'])) {
     $l='<label class="lb1"><p>Cond.de Pagto:&nbsp</p></label><label class="lb2">'.$vCP.'</label>';
 	echo $l;		
     $l='<label class="lb1"><p>Observação:&nbsp</p></label><label class="lb2">'.$vObserv1.'</label><br>';
-	echo $l;		
+	echo $l;
+    if(isset($vObserv2))
+    {
+        $l='<label class="lb1"><p>Observação 2:&nbsp</p></label><label class="lb2">'.$vObserv2.'</label><br>';
+	    echo $l;
+    }
     $l='<label class="lb1"><p>Data da Entrega:&nbsp</p></label><label class="lb2">'.$vEntrega.'</label>';
 	echo $l;		
     $l='<label class="lb1"><p>Local da Entrega:&nbsp</p></label><label class="lb2">'.$vObserv3.'</label></div>';
