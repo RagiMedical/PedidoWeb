@@ -12,12 +12,12 @@ if(!isset($_SESSION)){session_start();}
 <?php
     function TimerEnviaSms ($destino,$mensagem) {
       $UserID='3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
-      $Token='22852958';
-      //echo $mensagem;
+      $Token='20670665';
+      echo $mensagem;
       $mensagem=urlencode($mensagem);
       $URLGateway='http://www.misterpostman.com.br/gateway.aspx?UserID='.$UserID.'&Token='.$Token.'&NroDestino='.$destino.'&Mensagem='.$mensagem.'';
       $Content=file_get_contents($URLGateway);
-      //echo '-'.$Content.'-'.'<br>';
+      echo '-'.$Content.'-'.'<br>';
       return($Content);
     }
 
@@ -27,7 +27,7 @@ if (isset($_SESSION['cliente'])){
     
 	$l='<form id="f_escolhe" method="post">
 		<fieldset class="img">                             
-			<img src="Logo_Ragi1.png">                  
+			<img id="logo-principal" src="Logo_Ragi1.png">                  
 		</fieldset>
 	<fieldset class="corpo">';
 	$_SESSION['limit1']=0;

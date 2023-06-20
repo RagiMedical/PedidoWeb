@@ -32,15 +32,17 @@ if (!isset($_SESSION)) {
     if (isset($_POST['codcli']) && isset($_POST['codpro'])) {
 
         require('coneccao.php');
-        $query = "select codigo  from venda where guia='" . $_POST['EDguia'] . "'";
+        $query = "select codigo  from venda where guia = '" . $_POST['EDguia'] . "'";
 
         $Qaux = @mysqli_query($con, $query);
         $vCampos = mysqli_fetch_assoc($Qaux);
-        if (empty($vCampos[0])) {
+        echo $vCampos['codigo'];
+        if (!empty($vCampos['codigo'])) {
             $_SESSION['voltarpara'] = 'ChamaPedidoUnico.php';
             $_SESSION['tipoerro'] = 8;
             header('Refresh:0; /pedidoweb/redirect1.php');
         }
+
         $query = "select p.descri as 'descri' ,cad.descri as 'forn_descri' ,p.ean as 'ean' ,p.unimed as 'unimed' ,p.codforn as 'codforn' ,p.qtd_pad as 'qtd_pad'  from produto p join cliente cad on cad.codigo = p.codforn where p.codigo=" . $_POST['codpro'];
 
         $Qaux = @mysqli_query($con, $query);

@@ -10,10 +10,6 @@
         <link rel="stylesheet" href="css/pedidodiu.css">
 		 <script language="javascript" type="text/javascript">
         function OnClickProduto(vProduto) {
-			 gridpedido.codpro.value=vProduto;
-                    gridpedido.action="PedirQtdePedUnico.php";
-                    gridpedido.submit;
-                    return true;
             var vDataProc=gridpedido.entrega.value;
             var vContinua=0;
             var vGuia=gridpedido.EDguia.value;
@@ -53,13 +49,13 @@
                 var diasP=(anoP*365)+(mesP*30)+diaP;
                 var diasH=(anoH*365)+(mesH*30)+diaH;
                 dias=diasP-diasH;
-                if (dias>1) {
+                if (dias>=0) {
                     gridpedido.codpro.value=vProduto;
                     gridpedido.action="PedirQtdePedUnico.php";
                     gridpedido.submit;
                     return true;
                 } else {
-                    alert('FAVOR INFORMAR A PREVISÃO DA DATA DE ENTREGA, DATA TEM QUE SER SUPERIOR À 2 DÍAS ÚTEIS DA DATA ATUAL');
+                    alert('FAVOR INFORMAR A PREVISÃO DA DATA DE ENTREGA, A DATA DE ENTREGA NÃO PODE SER MENOR QUE A DATA ATUAL');
                     gridpedido.entrega.focus();
                     return false;
                 }
