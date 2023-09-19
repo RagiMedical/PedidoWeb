@@ -79,14 +79,40 @@ if (!isset($_SESSION)) {
 
 	function TimerEnviaSms($destino, $mensagem)
 	{
-		$UserID = '3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
-		$Token = '20670665';
-		$mensagem = urlencode($mensagem);
-		$URLGateway = 'http://web.misterpostman.com.br/gateway.aspx?UserID=' . $UserID . '&Token=' . $Token . '&NroDestino=' . $destino . '&Mensagem=' . $mensagem . '';
-		$Content = file_get_contents($URLGateway);
-		//echo $Content;
-	}
+		/*$UserID='3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
+      $Token='20670665';
+      echo $mensagem;
+      $mensagem=urlencode($mensagem);
+      $URLGateway='http://www.misterpostman.com.br/gateway.aspx?UserID='.$UserID.'&Token='.$Token.'&NroDestino='.$destino.'&Mensagem='.$mensagem.'';
+      $Content=file_get_contents($URLGateway);
+      echo '-'.$Content.'-'.'<br>';
+      return($Content);*/
+		$curl = curl_init();
 
+		curl_setopt_array($curl, [
+			CURLOPT_URL => "https://v5.chatpro.com.br/chatpro-82170df697/api/v1/send_message",
+			CURLOPT_RETURNTRANSFER => true,
+			CURLOPT_ENCODING => "",
+			CURLOPT_MAXREDIRS => 10,
+			CURLOPT_TIMEOUT => 30,
+			CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+			CURLOPT_CUSTOMREQUEST => "POST",
+			CURLOPT_POSTFIELDS => json_encode([
+				'number' => $destino,
+				'message' => $mensagem
+			]),
+			CURLOPT_HTTPHEADER => [
+				"Authorization: 21a6ff1744ecdee2fc9041bcb857c2bf",
+				"accept: application/json",
+				"content-type: application/json"
+			],
+		]);
+
+		$response = curl_exec($curl);
+		$err = curl_error($curl);
+
+		curl_close($curl);
+	}
 	$query1 = "SELECT * FROM mensagemmsm WHERE tiposms = 1";
 	$Qaux = @mysqli_query($con, $query1);
 	if (@mysqli_num_rows($Qaux) > 0) {
