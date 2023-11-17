@@ -17,12 +17,16 @@ if (!isset($_SESSION)) {
                 if (vQtde % vPadrao > 0) {
                     alert('Quantidade deve ser Multiplo de : ' + vPadrao);
                     fqtde.EDqtde.focus();
+                    document.getElementById('btn-enviar').disabled = false;
                 } else {
-                    alert('valped: ' + fqtde.val_ped.value);
+                    document.getElementById('btn-enviar').disabled = true;
                     return true
                 };
                 return false;
-            } else return true;
+            } else {
+                document.getElementById('btn-enviar').disabled = true;
+                return true;
+            }
         }
     </script>
 </head>
@@ -131,7 +135,7 @@ if (!isset($_SESSION)) {
         echo $l;
         $l = '<fieldset class="parte3">';
         echo $l;
-        $l = '<input type="submit" onclick="return ValidarQtde(' . $vQtde . ')" value="Gravar Item"/>';
+        $l = '<input id="btn-enviar" type="submit" onclick="return ValidarQtde(' . $vQtde . ')" value="Gravar Item"/>';
         echo $l;
         $l = '<input type="submit" formnovalidate value="Voltar" formaction="voltar.php"/>';
         echo $l;

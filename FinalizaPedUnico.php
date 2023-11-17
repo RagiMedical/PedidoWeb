@@ -26,6 +26,14 @@ if (!isset($_SESSION)) {
 		header('Refresh:0; /pedidoweb/redirect1.php');
 	}
 
+	$vGuia = $_POST['EDguia'];
+	$query = "select id from venda where guia = '".$vGuia."'";
+	$Qaux = @mysqli_query($con, $query);
+	if(!empty($Qaux)){
+		$_SESSION['voltarpara'] = 'ChamaPedidoUnico.php';
+        $_SESSION['tipoerro'] = 8;
+        header('Refresh:0; /pedidoweb/redirect1.php');
+	}
 
 
 	$vval_ped = $_POST['val_ped'];
@@ -39,6 +47,7 @@ if (!isset($_SESSION)) {
 	$vNomeProduto = $vCampos['descri'];
 	$vUnimed = $vCampos['unimed'];
 	$vPrUnit = $vCampos['pr_unit'];
+	$vReduzido = $vCampos['reduzido'];
 
 	$vObserv1 = $_POST['EDobserv1'];
 	$vObserv2 = $_POST['EDobserv2'];
@@ -53,6 +62,8 @@ if (!isset($_SESSION)) {
 	$vData1 = $vData1[2] . '-' . $vData1[1] . '-' . $vData1[0];
 
 	$vEntrega = $_POST['entrega'];
+
+	
 
 	$query = "insert into venda (cliente,guia,faturado,fechado,observ1,observ2,entrega,usuario,val_ped,data,pedidohora,diu,PedUnico) values (" . $_SESSION["cliente"] . ",'" . $_POST['EDguia'] . "','N','S','" . $vObserv1 . "','" . $vObserv2 . "','" . $vEntrega . "'," . $_SESSION["usuario"] . "," . $vTotal . ",'" . $vData1 . "','" . $vHora . "','N','S')";
 
@@ -79,14 +90,7 @@ if (!isset($_SESSION)) {
 
 	function TimerEnviaSms($destino, $mensagem)
 	{
-		/*$UserID='3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
-      $Token='20670665';
-      echo $mensagem;
-      $mensagem=urlencode($mensagem);
-      $URLGateway='http://www.misterpostman.com.br/gateway.aspx?UserID='.$UserID.'&Token='.$Token.'&NroDestino='.$destino.'&Mensagem='.$mensagem.'';
-      $Content=file_get_contents($URLGateway);
-      echo '-'.$Content.'-'.'<br>';
-      return($Content);*/
+
 		$curl = curl_init();
 
 		curl_setopt_array($curl, [
@@ -112,14 +116,24 @@ if (!isset($_SESSION)) {
 		$err = curl_error($curl);
 
 		curl_close($curl);
+
+
+		$UserID = '3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
+		$Token = '20670665';
+		echo $mensagem;
+		$mensagem1 = urlencode($mensagem);
+		$URLGateway = 'http://www.misterpostman.com.br/gateway.aspx?UserID=' . $UserID . '&Token=' . $Token . '&NroDestino=' . $destino . '&Mensagem=' . $mensagem1 . '';
+		$Content = file_get_contents($URLGateway);
+		echo '-' . $Content . '-' . '<br>';
 	}
 	$query1 = "SELECT * FROM mensagemmsm WHERE tiposms = 1";
 	$Qaux = @mysqli_query($con, $query1);
 	if (@mysqli_num_rows($Qaux) > 0) {
 		while ($vCampos = @mysqli_fetch_assoc($Qaux)) {
-			TimerEnviaSms($vCampos['fone'], 'Ped Web ' . $vPedido . ' prod ' . $vCodpro . ' qtde ' . $vQtde . '  Guia:' . $_POST['EDguia'] . '  - ' . $_SESSION['nomecliente'] . ';');
+			TimerEnviaSms($vCampos['fone'], 'Ped Web ' . $vPedido . ' prod ' . $vCodpro . ' - ' . $vReduzido . ' qtde ' . $vQtde . '  Guia:' . $_POST['EDguia'] . '  - ' . $_SESSION['nomecliente'] . ';');
 		}
 	}
+
 
 	$l = '<form name="FfinalizaDiu" method="post" action="escolhe.php">';
 	echo $l;

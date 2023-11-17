@@ -16,14 +16,13 @@ if (!isset($_SESSION)) {
 	<?php
 	function TimerEnviaSms($destino, $mensagem)
 	{
-		/*$UserID='3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
-      $Token='20670665';
-      echo $mensagem;
-      $mensagem=urlencode($mensagem);
-      $URLGateway='http://www.misterpostman.com.br/gateway.aspx?UserID='.$UserID.'&Token='.$Token.'&NroDestino='.$destino.'&Mensagem='.$mensagem.'';
-      $Content=file_get_contents($URLGateway);
-      echo '-'.$Content.'-'.'<br>';
-      return($Content);*/
+		$UserID = '3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
+		$Token = '20670665';
+		echo $mensagem;
+		$mensagem = urlencode($mensagem);
+		$URLGateway = 'http://www.misterpostman.com.br/gateway.aspx?UserID=' . $UserID . '&Token=' . $Token . '&NroDestino=' . $destino . '&Mensagem=' . $mensagem . '';
+		$Content = file_get_contents($URLGateway);
+		echo '-' . $Content . '-' . '<br>';
 		$curl = curl_init();
 
 		curl_setopt_array($curl, [

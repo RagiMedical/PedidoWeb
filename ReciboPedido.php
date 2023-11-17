@@ -53,6 +53,12 @@ if (!isset($_SESSION)) {
         } else {
             echo $response;
         }*/
+        
+        $UserID = '3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
+        $Token = '22852958';
+        $mensagem = urlencode($mensagem);
+        $URLGateway = 'http://www.misterpostman.com.br/gateway.aspx?UserID=' . $UserID . '&Token=' . $Token . '&NroDestino=' . $destino . '&Mensagem=' . $mensagem . '';
+        $Content = file_get_contents($URLGateway);
     }
     if (isset($_SESSION['pedido'])) {
         require('coneccao.php');
