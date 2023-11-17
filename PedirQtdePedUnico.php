@@ -17,14 +17,12 @@ if (!isset($_SESSION)) {
                 if (vQtde % vPadrao > 0) {
                     alert('Quantidade deve ser Multiplo de : ' + vPadrao);
                     fqtde.EDqtde.focus();
-                    document.getElementById('btn-enviar').disabled = false;
                 } else {
-                    document.getElementById('btn-enviar').disabled = true;
+                    alert('valped: ' + fqtde.val_ped.value);
                     return true
                 };
                 return false;
             } else {
-                document.getElementById('btn-enviar').disabled = true;
                 return true;
             }
         }

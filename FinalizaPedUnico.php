@@ -16,11 +16,10 @@ if (!isset($_SESSION)) {
 	require('coneccao.php');
 
 	$query = "select codigo  from venda where guia = '" . $_POST['EDguia'] . "'";
-
 	$Qaux = @mysqli_query($con, $query);
 	$vCampos = mysqli_fetch_assoc($Qaux);
 
-	if (!empty($vCampos['codigo']) && !empty($Qaux)) {
+	if (!empty($vCampos['codigo'])) {
 		$_SESSION['voltarpara'] = 'ChamaPedidoUnico.php';
 		$_SESSION['tipoerro'] = 8;
 		header('Refresh:0; /pedidoweb/redirect1.php');
@@ -111,11 +110,11 @@ if (!isset($_SESSION)) {
 
 			$UserID = '3f9c6f24-4aa4-41c7-99b6-ee40b6bf764e';
 			$Token = '20670665';
-			echo $mensagem;
+			//echo $mensagem;
 			$mensagem1 = urlencode($mensagem);
 			$URLGateway = 'http://www.misterpostman.com.br/gateway.aspx?UserID=' . $UserID . '&Token=' . $Token . '&NroDestino=' . $destino . '&Mensagem=' . $mensagem1 . '';
 			$Content = file_get_contents($URLGateway);
-			echo '-' . $Content . '-' . '<br>';
+			//echo '-' . $Content . '-' . '<br>';
 		}
 		$query1 = "SELECT * FROM mensagemmsm WHERE tiposms = 1";
 		$Qaux = @mysqli_query($con, $query1);
